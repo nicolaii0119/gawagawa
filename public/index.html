@@ -1,0 +1,232 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meow World | Home</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background-color: #fff8f0;
+            color: #49372f;
+        }
+
+        /* Navigation */
+        header {
+            background-color: #f4d6c6;
+            padding: 20px 8%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-size: 26px;
+            font-weight: bold;
+            color: #8b5742;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: #49372f;
+            margin-left: 20px;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: #d17c68;
+        }
+
+        /* Hero Section */
+        .hero {
+            text-align: center;
+            padding: 70px 20px;
+        }
+
+        .hero h1 {
+            font-size: 42px;
+            margin-bottom: 15px;
+            color: #8b5742;
+        }
+
+        .hero p {
+            font-size: 17px;
+            margin-bottom: 25px;
+        }
+
+        .hero img {
+            width: 300px;
+            height: 250px;
+            object-fit: cover;
+            border-radius: 20px;
+            margin-top: 15px;
+        }
+
+        .btn {
+            display: inline-block;
+            background-color: #d99078;
+            color: white;
+            padding: 12px 25px;
+            text-decoration: none;
+            border-radius: 25px;
+            margin-top: 10px;
+        }
+
+        .btn:hover {
+            background-color: #b96d58;
+        }
+
+        /* About Section */
+        .about {
+            background-color: #f9e6dc;
+            text-align: center;
+            padding: 50px 20px;
+        }
+
+        .about h2, .cats h2 {
+            color: #8b5742;
+            font-size: 30px;
+            margin-bottom: 20px;
+        }
+
+        .about p {
+            max-width: 650px;
+            margin: auto;
+            line-height: 1.8;
+        }
+
+        /* Cats Section */
+        .cats {
+            padding: 50px 8%;
+            text-align: center;
+        }
+
+        .cat-container {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 25px;
+        }
+
+        .cat-card {
+            background-color: white;
+            width: 250px;
+            padding: 15px;
+            border-radius: 15px;
+            box-shadow: 0 4px 10px #00000015;
+        }
+
+        .cat-card img {
+            width: 100%;
+            height: 180px;
+            object-fit: cover;
+            border-radius: 12px;
+        }
+
+        .cat-card h3 {
+            margin: 12px 0 8px;
+            color: #8b5742;
+        }
+
+        /* Footer */
+        footer {
+            background-color: #f4d6c6;
+            text-align: center;
+            padding: 20px;
+            margin-top: 30px;
+        }
+
+        @media (max-width: 600px) {
+            header {
+                flex-direction: column;
+                gap: 15px;
+            }
+
+            nav a {
+                margin: 0 7px;
+            }
+
+            .hero h1 {
+                font-size: 32px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <div class="logo">🐱 Meow World</div>
+
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#cats">Cats</a>
+        </nav>
+    </header>
+
+    <section class="hero" id="home">
+        <h1>Welcome to Meow World! 🐾</h1>
+        <p>A little place filled with cuteness, whiskers, and fluffy friends.</p>
+
+        <img src="https://images.unsplash.com/photo-1573865526739-10659fec78a5?w=600"
+             alt="Cute cat">
+
+        <br>
+        <a href="#cats" class="btn">Meet the Cats</a>
+    </section>
+
+    <section class="about" id="about">
+        <h2>About Cats 🐈</h2>
+        <p>
+            Cats are adorable and playful animals that bring happiness
+            to our lives. They are known for their soft fur, curious
+            personalities, and independent nature. Whether they are
+            sleeping, playing, or asking for treats, cats always make
+            our days better!
+        </p>
+    </section>
+
+    <section class="cats" id="cats">
+        <h2>Meet Our Furry Friends</h2>
+
+        <div class="cat-container">
+
+            <div class="cat-card">
+                <img src="https://images.unsplash.com/photo-1514888286974-6c03e2ca1dba?w=500"
+                     alt="Orange cat">
+                <h3>Fluffy</h3>
+                <p>A sweet and playful little friend.</p>
+            </div>
+
+            <div class="cat-card">
+                <img src="https://images.unsplash.com/photo-1495360010541-f48722b34f7d?w=500"
+                     alt="Gray cat">
+                <h3>Mittens</h3>
+                <p>A curious cat who loves adventures.</p>
+            </div>
+
+            <div class="cat-card">
+                <img src="https://images.unsplash.com/photo-1513360371669-4adf3dd7dff8?w=500"
+                     alt="Cute kitten">
+                <h3>Cookie</h3>
+                <p>A tiny kitten full of energy and love.</p>
+            </div>
+
+        </div>
+    </section>
+
+    <footer>
+        <p>🐾 Made with love for cats | © 2026 Meow World</p>
+    </footer>
+
+</body>
+</html>
