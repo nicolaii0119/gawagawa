@@ -1,0 +1,17 @@
+name: Deploy to Ubuntu Server
+
+on:
+  push:
+    branches: ["main"]
+
+jobs:
+  deploy:
+    runs-on: self-hosted
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v4
+
+      - name: Copy files to /var/www/student_user_13
+        run: |
+          mkdir -p /var/www/student_user_13
+          rsync -av --delete --no-owner --no-group --exclude='.git' --exclude='.github' ./ /var/www/student_user_13/
